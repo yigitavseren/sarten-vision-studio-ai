@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+
+# YOLOv8 Training Results (Except the best model if you want to keep it)
+yolo_sonuclar/
+!yolo_sonuclar/leke_tespiti/weights/best.pt
+
+# Datasets & Images (Too large for GitHub)
+*.jpg
+*.jpeg
+*.png
+yolo_dataset/
+
+# IDE files
+.vscode/
+.idea/
